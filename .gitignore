@@ -1,0 +1,9 @@
+.tools/
+.claude/
+cache/
+build/
+output/
+__pycache__/
+*.wav
+*.obj
+*.exe
