@@ -1,8 +1,8 @@
 # Coruscant • The Meridian
 
-[![A golden tower above the clouds at sunset, the sun framed between its piers, with a passenger liner passing](docs/frames/crown.jpg)](https://drive.google.com/drive/folders/1vhOMr7vjLz_q2xi-po7Bl3SmOwB-RS80)
+[![A golden tower above the clouds at sunset, the sun framed between its piers, with a passenger liner passing](docs/frames/crown.jpg)](https://www.youtube.com/watch?v=dfK4ZOxDFTk)
 
-**[Get the film in 4K](https://drive.google.com/drive/folders/1vhOMr7vjLz_q2xi-po7Bl3SmOwB-RS80)** • [Music, stills and everything else](https://drive.google.com/drive/folders/18p4Ap14dbJzCGYuEhA2srcG5S7jgn5w6)
+**[Watch the film in 4K on YouTube](https://www.youtube.com/watch?v=dfK4ZOxDFTk)** • [Download the film, the music and the stills](https://drive.google.com/drive/folders/18p4Ap14dbJzCGYuEhA2srcG5S7jgn5w6)
 
 **Nobody drew this tower. Nobody painted these clouds.** A computer program worked them out from written instructions.
 
@@ -111,8 +111,8 @@ Watch it in a dark room, on the biggest screen you have, with good headphones or
 | Movement | Pitch, delay and echoes are worked out from where each engine is, with sound travelling at 343 metres a second |
 | Separate files | The music alone, the effects alone and the full mix, all uncompressed |
 
-The untouched master and the separate sound files are in the
-[download folder](https://drive.google.com/drive/folders/18p4Ap14dbJzCGYuEhA2srcG5S7jgn5w6). Drive's own player shows a small
+YouTube compresses everything, and its version has a slightly louder mix. The untouched master and the separate sound files are
+in the [download folder](https://drive.google.com/drive/folders/18p4Ap14dbJzCGYuEhA2srcG5S7jgn5w6). Drive's own player shows a small
 preview, so download the files to get the full quality.
 
 ## What went wrong along the way
